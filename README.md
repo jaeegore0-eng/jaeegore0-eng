@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Jaee Gore 👋
 
-<!--
-**jaeegore0-eng/jaeegore0-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*IT Student at Prof. Ram Meghe Institute of Technology & Research | Amravati, India*
 
-Here are some ideas to get you started:
+#### 🌱 What I'm Learning
+- Python, Full Stack Development
+- AI-driven Projects to solve Real World Problems
+- C, Core java, DBMS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack
+C Core java Python Git GitHub
+
+#### 🎯 Goal
+Building projects and learning new technologies every day.
+
+#### 📫 Connect With Mehttps:
+//www.linkedin.com/in/jaee-gore-444b72394?utm_source=share_via&utm_content=profile&utm_medium=member_android
